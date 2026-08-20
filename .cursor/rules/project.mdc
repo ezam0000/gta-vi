@@ -1,0 +1,37 @@
+---
+description: Companion site asset policy, skills, and content safety
+alwaysApply: true
+---
+
+# Companion site rules
+
+Read [gta6-companion-site-spec.md](gta6-companion-site-spec.md) and [design-language.md](design-language.md) before layout or prompts. Do not copy skill bodies into this repo.
+
+## Asset policy
+
+- No inline SVG art, AI image URLs, Unsplash, or placeholder hosts.
+- Icons: Font Awesome only (`@fortawesome/react-fontawesome` + free-solid).
+- Images: `data-asset-slot` placeholders with explicit size. Log every slot in `ASSETS.md`.
+- Ed supplies finals. Agent writes Gemini/ChatGPT prompts only. No Higgsfield. Never substitute.
+
+## Design language
+
+Follow `design-language.md` and `design-tokens.css`. Match the official VI family (color, type, density, motion). Do not clone Rockstar wordmarks or a layout that reads as official. No default shadcn zinc. No Netflix red `#e50914` as brand.
+
+## Skills
+
+Always: `ken-burns-loading` (hero + `/wallpapers` plates only), `reference-locked-visual-prompts`, `mobile-web-ux`, `favicon-tab-url`, `humanizer`, plugin `nextjs` / `shadcn` / `react-best-practices`, project `vice-visual-language`.
+
+Ken Burns on cards is a single-image CSS pan/zoom unless Ed delivers two identically framed plates. No `framer-motion`.
+
+Later: mascot-blink, web-perf, Vercel env/deploy. Skip 3D unless Ed greenlights after SEO steps 1 to 6.
+
+## 21st.dev
+
+First resort for nav, cards, tables, accordion, newsletter, news grid. Then strip lucide, inline SVG, and external imgs. Check `package.json` for `lucide-react` after every generation. `search_logo` only for PlayStation, Xbox, Amazon.
+
+Allowed: radix, cva, clsx, tailwind-merge. Rejected: lucide-react, react-icons, framer-motion, heroicons.
+
+## Content safety
+
+No leaks, datamines, or leaked maps. No Rockstar stills, key art, logos, or wordmarks in `public/` or git. `_ref/rockstar/` is gitignored, `never_ship`. Published art must not show recognizable Rockstar characters.
