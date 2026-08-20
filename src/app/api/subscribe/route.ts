@@ -5,8 +5,8 @@ const EMAIL =
 
 export async function POST(request: Request) {
   const key = process.env.RESEND_API_KEY;
-  const audienceId = process.env.RESEND_AUDIENCE_ID;
-  if (!key || !audienceId) {
+  const segmentId = process.env.RESEND_SEGMENT_ID;
+  if (!key || !segmentId) {
     return Response.json({ ok: false }, { status: 503 });
   }
 
@@ -23,14 +23,20 @@ export async function POST(request: Request) {
   }
 
   const resend = new Resend(key);
-  const { error } = await resend.contacts.create({
+  const created = await resend.contacts.create({
     email,
     unsubscribed: false,
-    audienceId,
+    segments: [{ id: segmentId }],
   });
 
-  if (error) {
-    return Response.json({ ok: false }, { status: 400 });
+  if (created.error) {
+    const added = await resend.contacts.segments.add({
+      email,
+      segmentId,
+    });
+    if (added.error) {
+      return Response.json({ ok: false }, { status: 400 });
+    }
   }
 
   return Response.json({ ok: true });
