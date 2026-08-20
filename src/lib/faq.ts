@@ -68,7 +68,7 @@ export const FAQ: FaqEntry[] = [
     title: "Price",
     question: "How much does Grand Theft Auto VI cost?",
     answer:
-      "Check official PlayStation, Xbox, or other storefronts for current prices. This site does not sell the game.",
+      "In the US, Standard is $79.99 and Ultimate is $99.99 on the PlayStation Store and Xbox Store. Your region may differ. This site does not sell the game. Use the editions page for store links.",
   },
   {
     slug: "system-requirements",
