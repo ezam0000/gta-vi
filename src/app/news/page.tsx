@@ -2,7 +2,7 @@ import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta(
   "News",
-  "Short notes on official Grand Theft Auto VI announcements, with source links.",
+  "Verified Grand Theft Auto VI updates from Rockstar, with source links.",
   "/news",
 );
 
@@ -10,10 +10,10 @@ export default function NewsPage() {
   return (
     <article className="page">
       <h1>News</h1>
-      <p>
-        Short notes on official announcements. No rumor roundups. When Rockstar
-        posts a date, edition, or trailer, it lands here with a source link.
-      </p>
+      <p>Grand Theft Auto VI launched November 19, 2026 on PS5 and Xbox Series X|S.</p>
+      <a href="https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available" rel="noopener noreferrer">Read Rockstar&apos;s launch announcement</a>
+      <p>For new updates, use the official Newswire.</p>
+      <a href="https://www.rockstargames.com/newswire?tag=vi" rel="noopener noreferrer">Rockstar Newswire</a>
     </article>
   );
 }

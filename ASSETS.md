@@ -1,9 +1,9 @@
 # Asset ledger
 
-Empty `data-asset-slot` placeholders. Ed supplies files. Do not fill these with generated images, Unsplash, or inline SVG.
+Published asset register. Official Rockstar source images stay in the private reference directory and never ship.
 
 | slug | size | page | notes |
 | --- | --- | --- | --- |
-| `home-hero` | 1920x1080 | `/` | Ken Burns later: identically framed bg + fg plates. Single empty slot until then. |
+| `masked-hosts-airboat` | 1672x941 | `/` | Original generated masked hosts, grounded in-game style. Composition established in private Blender blockout; official screenshot used as a private rendering reference. No source screenshot ships. |
 
 Favicon and share image are not slotted yet.

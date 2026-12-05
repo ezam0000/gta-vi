@@ -12,20 +12,25 @@ export function NewsletterForm() {
     setStatus("idle");
     const form = e.currentTarget;
     const email = String(new FormData(form).get("email") ?? "").trim();
-    const res = await fetch("/api/subscribe", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email }),
-    });
-    setPending(false);
-    setStatus(res.ok ? "ok" : "err");
-    if (res.ok) form.reset();
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      setStatus(res.ok ? "ok" : "err");
+      if (res.ok) form.reset();
+    } catch {
+      setStatus("err");
+    } finally {
+      setPending(false);
+    }
   }
 
   return (
     <form className="site-footer__form" onSubmit={onSubmit}>
       <label htmlFor="email" className="site-footer__label">
-        Email for launch notes
+        Get new challenges by email
       </label>
       <div className="site-footer__fields">
         <input

@@ -2,7 +2,7 @@ import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta(
   "Wallpapers",
-  "Original wallpaper plates. No Rockstar screenshots, key art, or logos.",
+  "The Detour wallpaper collection. Downloads appear after reference, rights, and owner review.",
   "/wallpapers",
 );
 
@@ -10,11 +10,8 @@ export default function WallpapersPage() {
   return (
     <article className="page">
       <h1>Wallpapers</h1>
-      <p>
-        Original plates only. No Rockstar screenshots, key art, or logos. Ken
-        Burns motion waits until identically framed background and foreground
-        plates are in the asset slots.
-      </p>
+      <p>Every wallpaper is checked beside its exact in-game reference before you can download it. Downloads will appear after approval.</p>
+      <a href="https://www.rockstargames.com/VI/media" rel="noopener noreferrer">Browse official wallpapers at Rockstar</a>
     </article>
   );
 }

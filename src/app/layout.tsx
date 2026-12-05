@@ -27,11 +27,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: {
-    default: "Countdown",
-    template: "%s",
+    default: "The Detour | GTA VI fan site",
+    template: "%s | The Detour",
   },
   description:
-    "A fan site about Grand Theft Auto VI. Dates, editions, trailers, and official news for the November 19, 2026 launch.",
+    "An independent Grand Theft Auto VI fan site with player challenges, practical console gear guides, and official news.",
   alternates: { canonical: "/" },
 };
 

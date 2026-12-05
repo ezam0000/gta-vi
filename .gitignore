@@ -44,3 +44,12 @@ next-env.d.ts
 # private Rockstar refs
 _ref/rockstar/*
 !_ref/rockstar/README.md
+
+# private concept previews pending visual approval
+_concepts/
+
+# private visual reference and security planning documents
+docs/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

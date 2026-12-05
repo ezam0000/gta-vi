@@ -30,11 +30,6 @@ export const ROWS: { label: string; standard: string; ultimate: string }[] = [
     standard: "Yes",
     ultimate: "Digital only",
   },
-  {
-    label: "Vintage Vice City Pack and one month of GTA+",
-    standard: "If bought before Nov 20, 2026",
-    ultimate: "If bought before Nov 20, 2026",
-  },
 ];
 
 export const STORES = {

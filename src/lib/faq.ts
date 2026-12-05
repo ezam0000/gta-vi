@@ -11,22 +11,22 @@ export const FAQ: FaqEntry[] = [
   {
     slug: "release-date",
     title: "Launch date",
-    question: "When does Grand Theft Auto VI come out?",
-    answer: `Grand Theft Auto VI releases ${LAUNCH_DISPLAY} on PlayStation 5 and Xbox Series X|S. Rockstar posted that date on the Newswire. Check the release date page on this site for the short version.`,
+    question: "When did Grand Theft Auto VI come out?",
+    answer: `Grand Theft Auto VI launched ${LAUNCH_DISPLAY} on PlayStation 5 and Xbox Series X|S. Rockstar confirmed it on the Newswire.`,
   },
   {
     slug: "platforms",
     title: "Platforms",
     question: "What platforms is Grand Theft Auto VI on?",
     answer:
-      "Launch platforms are PlayStation 5 and Xbox Series X|S. A PC date has not been named.",
+      "The game is out on PlayStation 5 and Xbox Series X|S. A PC date has not been named.",
   },
   {
     slug: "pc-release-date",
     title: "PC date",
     question: "When does Grand Theft Auto VI come out on PC?",
     answer:
-      "Rockstar has not named a PC release date. Console launch is November 19, 2026.",
+      "Rockstar has not named a PC release date. The game launched on consoles November 19, 2026.",
   },
   {
     slug: "editions",
@@ -34,13 +34,6 @@ export const FAQ: FaqEntry[] = [
     question: "What editions does Grand Theft Auto VI have?",
     answer:
       "There is a Standard edition and an Ultimate edition for PlayStation 5 and Xbox Series X|S. This site does not sell the game. Buy links, when added, will go to official storefronts.",
-  },
-  {
-    slug: "preload",
-    title: "Preload",
-    question: "When does Grand Theft Auto VI preload open?",
-    answer:
-      "Preload for preorders opens November 12, 2026. Confirm on the official store page for your platform.",
   },
   {
     slug: "map-size",

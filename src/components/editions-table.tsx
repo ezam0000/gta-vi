@@ -88,7 +88,7 @@ export function EditionsTable() {
       </div>
       {affiliate ? (
         <p className="editions-note">
-          As an Amazon Associate this site earns from qualifying purchases.
+          As an Amazon Associate I earn from qualifying purchases.
         </p>
       ) : null}
     </div>

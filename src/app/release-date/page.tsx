@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { pageMeta } from "@/lib/metadata";
-import { LAUNCH_DISPLAY, NEWSWIRE } from "@/lib/site";
+import { LAUNCH_DISPLAY } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Release date",
-  `Grand Theft Auto VI releases ${LAUNCH_DISPLAY} on PlayStation 5 and Xbox Series X|S.`,
+  `Grand Theft Auto VI launched ${LAUNCH_DISPLAY} on PlayStation 5 and Xbox Series X|S.`,
   "/release-date",
 );
 
@@ -22,23 +22,19 @@ export default function ReleaseDatePage() {
           publisher: { "@type": "Organization", name: "Rockstar Games" },
         }}
       />
-      <h1>Grand Theft Auto VI releases November 19, 2026</h1>
+      <h1>Grand Theft Auto VI is out</h1>
       <p>
-        Rockstar set launch for PlayStation 5 and Xbox Series X|S on{" "}
-        {LAUNCH_DISPLAY}. That is the date this page is for.
+        Rockstar launched the game for PlayStation 5 and Xbox Series X|S on{" "}
+        {LAUNCH_DISPLAY}.
       </p>
       <p>
         PC does not have a date. Use the{" "}
         <Link href="/pc-release-date">PC release date</Link> page for that split.
       </p>
       <p>
-        Preload for preorders opens November 12, 2026. Confirm on the store page
-        for your platform.
-      </p>
-      <p>
         Source:{" "}
-        <a href={NEWSWIRE} rel="noopener noreferrer">
-          Rockstar Newswire
+        <a href="https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available" rel="noopener noreferrer">
+          Rockstar launch announcement
         </a>
         .
       </p>

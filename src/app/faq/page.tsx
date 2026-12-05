@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta(
   "FAQ",
-  "Short answers about Grand Theft Auto VI launch date, platforms, editions, and what is not announced.",
+  "Short answers about Grand Theft Auto VI platforms, editions, and PC availability.",
   "/faq",
 );
 

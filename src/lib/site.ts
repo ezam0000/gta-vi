@@ -1,20 +1,18 @@
-export const SITE_NAME = "Fan site";
+export const SITE_NAME = "The Detour";
 
 export const LAUNCH_ISO = "2026-11-19T00:00:00.000Z";
 export const LAUNCH_DISPLAY = "November 19, 2026";
 
 export const NAV = [
-  { href: "/release-date", label: "Release date" },
-  { href: "/pc-release-date", label: "PC" },
-  { href: "/editions", label: "Editions" },
-  { href: "/trailers", label: "Trailers" },
-  { href: "/news", label: "News" },
-  { href: "/faq", label: "FAQ" },
+  { href: "/discover", label: "The Hunt" },
+  { href: "/gear", label: "Gear" },
   { href: "/wallpapers", label: "Wallpapers" },
+  { href: "/news", label: "News" },
+  { href: "/faq", label: "Answers" },
 ] as const;
 
-export const STORES_HREF = "/editions";
-export const STORES_LABEL = "Official stores";
+export const STORES_HREF = "/discover";
+export const STORES_LABEL = "Get a challenge";
 
 export const NEWSWIRE =
   "https://www.rockstargames.com/newswire";
