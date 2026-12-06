@@ -15,22 +15,21 @@ export default function HomePage() {
         />
         <div className="home-hero__copy">
           <h1>Get lost<br />on purpose</h1>
-          <p>Grand Theft Auto VI is out. We make the detours worth taking.</p>
           <Link href="/discover" className="text-action">Get a challenge</Link>
         </div>
       </section>
       <section className="home-grid" aria-label="Explore The Detour">
         <Link href="/discover" className="home-grid__item">
-          <h2>The Hunt</h2>
-          <p>Small missions for players who want to see what they missed.</p>
+          <h2>Vice City after dark</h2>
+          <p>Photograph the same street by day and after dark.</p>
         </Link>
         <Link href="/gear" className="home-grid__item">
-          <h2>Gear that works</h2>
-          <p>Storage and controllers for the consoles you actually play on.</p>
+          <h2>Console storage</h2>
+          <p>PS5 takes compatible M.2 drives. Xbox uses expansion cards.</p>
         </Link>
         <Link href="/wallpapers" className="home-grid__item">
-          <h2>Wallpapers</h2>
-          <p>Downloads will appear here after reference and rights review.</p>
+          <h2>Official wallpapers</h2>
+          <p>Browse Rockstar&apos;s current downloads.</p>
         </Link>
       </section>
     </>

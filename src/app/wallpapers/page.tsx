@@ -10,8 +10,8 @@ export default function WallpapersPage() {
   return (
     <article className="page">
       <h1>Wallpapers</h1>
-      <p>Every wallpaper is checked beside its exact in-game reference before you can download it. Downloads will appear after approval.</p>
-      <a href="https://www.rockstargames.com/VI/media" rel="noopener noreferrer">Browse official wallpapers at Rockstar</a>
+      <p>Our downloads are awaiting reference review and approval.</p>
+      <a href="https://www.rockstargames.com/VI/media" rel="noopener noreferrer">Rockstar wallpapers</a>
     </article>
   );
 }

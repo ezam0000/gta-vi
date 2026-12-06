@@ -20,7 +20,6 @@ export function ChallengeMachine() {
     <div className="challenge">
       <p className="challenge__place">{challenge.place}</p>
       <h2>{challenge.task}</h2>
-      <p>{challenge.hint}</p>
       <div className="challenge__actions">
         <button type="button" onClick={() => setDone((value) => !value)}>
           {done ? "Completed" : "Mark complete"}
