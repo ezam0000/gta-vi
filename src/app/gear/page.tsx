@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta(
   "Gear",
-  "Practical storage and controller guidance for playing Grand Theft Auto VI on PS5 and Xbox Series X|S.",
+  "PS5 and Xbox Series X|S gear picks for Grand Theft Auto VI, with direct Amazon links.",
   "/gear",
 );
 
@@ -15,42 +15,63 @@ function amazonSearch(query: string) {
   return url.toString();
 }
 
+const products = [
+  {
+    name: "PULSE Elite headset",
+    detail: "PS5 audio with PlayStation Link",
+    image: "/images/pulse-elite-vice-city-mobile.png",
+    query: "PlayStation PULSE Elite wireless headset PS5 CFI-ZWH2",
+  },
+  {
+    name: "Xbox Wireless Headset",
+    detail: "Wireless audio for Series X|S",
+    image: "/images/xbox-headset-night.png",
+    query: "Xbox Wireless Headset 2024 Series X S black",
+  },
+  {
+    name: "Samsung 990 PRO 2 TB",
+    detail: "PS5 M.2 storage with heatsink",
+    image: "/images/samsung-990-pro-night.png",
+    query: "Samsung 990 PRO 2TB with heatsink PS5 MZ-V9P2T0CW",
+  },
+  {
+    name: "Seagate expansion card 2 TB",
+    detail: "Play Xbox Series X|S games from the card",
+    image: "/images/seagate-expansion-night.png",
+    query: "Seagate 2TB Storage Expansion Card Xbox Series X S STJR2000400",
+  },
+  {
+    name: "DualSense controller",
+    detail: "An extra official PS5 controller",
+    image: "/images/console-storage-night.png",
+    query: "PlayStation DualSense wireless controller PS5 white",
+  },
+  {
+    name: "Xbox Wireless Controller",
+    detail: "An extra Series X|S controller",
+    image: "/images/xbox-controller-night.png",
+    query: "Xbox Wireless Controller Carbon Black Series X S",
+  },
+];
+
 export default function GearPage() {
   const affiliate = Boolean(process.env.NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG);
 
   return (
-    <article className="page page--wide">
+    <article className="page page--wide shop-page">
       <h1>Gear that works</h1>
-      <p>Match the accessory to your console before you buy. The two storage systems are different.</p>
       {affiliate ? <p className="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p> : null}
-      <section className="gear-feature">
-        <Image src="/images/pulse-elite-vice-city.png" alt="PULSE Elite style headset beside a neon-lit Vice City window" fill sizes="(min-width: 1100px) 1100px, 100vw" className="gear-feature__image gear-feature__image--desktop" />
-        <Image src="/images/pulse-elite-vice-city-mobile.png" alt="" fill sizes="(max-width: 700px) 100vw, 1px" className="gear-feature__image gear-feature__image--mobile" />
-        <div className="gear-feature__copy">
-          <h2>Hear the city</h2>
-          <p>PULSE Elite for PS5. Check the model and seller before ordering.</p>
-          <a href={amazonSearch("PlayStation PULSE Elite wireless headset PS5")} rel="sponsored nofollow noopener noreferrer">Find PULSE Elite on Amazon</a>
-        </div>
-      </section>
-      <div className="gear-list">
-        <section>
-          <h2>PS5 storage</h2>
-          <p>A compatible M.2 NVMe SSD can hold and run PS5 games. Check the drive and heatsink dimensions against <a href="https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/" rel="noopener noreferrer">PlayStation&apos;s requirements</a>. A USB drive can store PS5 games but cannot launch them directly.</p>
-          <a href={amazonSearch("PS5 compatible Gen4 M.2 SSD with heatsink")} rel="sponsored nofollow noopener noreferrer">Browse PS5 M.2 drives on Amazon</a>
-        </section>
-        <section>
-          <h2>Xbox storage</h2>
-          <p>Use a Series X|S expansion card when you want added storage that runs optimized games. <a href="https://www.xbox.com/en-US/accessories/hard-drives/seagate-expansion-card" rel="noopener noreferrer">Xbox explains the expansion card</a>.</p>
-          <a href={amazonSearch("Xbox Series X S storage expansion card")} rel="sponsored nofollow noopener noreferrer">Browse Xbox expansion cards on Amazon</a>
-        </section>
-        <section>
-          <h2>Second controller</h2>
-          <p>Choose the controller made for your console. Check the seller and exact model before ordering.</p>
-          <div className="gear-links">
-            <a href={amazonSearch("DualSense wireless controller PS5")} rel="sponsored nofollow noopener noreferrer">Browse PS5 controllers on Amazon</a>
-            <a href={amazonSearch("Xbox wireless controller Series X S")} rel="sponsored nofollow noopener noreferrer">Browse Xbox controllers on Amazon</a>
-          </div>
-        </section>
+      <div className="shop-grid">
+        {products.map((product) => (
+          <section className="shop-card" key={product.name}>
+            <Image src={product.image} alt="" fill sizes="(min-width: 1050px) 33vw, (min-width: 800px) 50vw, 100vw" className="shop-card__image" />
+            <div className="shop-card__copy">
+              <h2>{product.name}</h2>
+              <p>{product.detail}</p>
+              <a href={amazonSearch(product.query)} rel="sponsored nofollow noopener noreferrer" aria-label={`Show ${product.name} on Amazon`}>Show on Amazon</a>
+            </div>
+          </section>
+        ))}
       </div>
     </article>
   );
