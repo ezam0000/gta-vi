@@ -6,8 +6,8 @@ export default function HomePage() {
     <>
       <section className="home-hero">
         <Image
-          src="/images/masked-hosts-airboat.png"
-          alt="Two masked characters pushing an airboat through a muddy swamp"
+          src="/images/old-people-mask-getaway.png"
+          alt="Two characters wearing old-person masks head toward a getaway car"
           fill
           priority
           sizes="100vw"

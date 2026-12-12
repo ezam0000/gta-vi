@@ -44,6 +44,7 @@ next-env.d.ts
 # private Rockstar refs
 _ref/rockstar/*
 !_ref/rockstar/README.md
+_ref/gameplay/
 
 # private concept previews pending visual approval
 _concepts/

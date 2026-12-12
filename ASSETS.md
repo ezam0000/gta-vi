@@ -4,6 +4,6 @@ Published asset register. Official Rockstar source images stay in the private re
 
 | slug | size | page | notes |
 | --- | --- | --- | --- |
-| `masked-hosts-airboat` | 1672x941 | `/` | Original generated masked hosts, grounded in-game style. Composition established in private Blender blockout; official screenshot used as a private rendering reference. No source screenshot ships. |
+| `old-people-mask-getaway` | 1672x941 | `/` | Original generated game-style scene. Rare old-person mask pair and clothing are based on specific private in-game frame references. Composition established in an editable Blender blockout. No source screenshot ships. |
 
 Favicon and share image are not slotted yet.
