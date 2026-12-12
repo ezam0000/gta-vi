@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Big_Shoulders, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -11,16 +11,16 @@ import "./globals.css";
 
 config.autoAddCss = false;
 
-const display = Big_Shoulders({
-  subsets: ["latin"],
-  weight: ["700", "900"],
+const display = localFont({
+  src: "./fonts/BigShoulders.ttf",
+  weight: "100 900",
   variable: "--font-display-face",
   adjustFontFallback: false,
 });
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const inter = localFont({
+  src: "./fonts/Inter.ttf",
+  weight: "100 900",
   variable: "--font-inter",
 });
 
