@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta(
@@ -22,6 +23,15 @@ export default function GearPage() {
       <h1>Gear that works</h1>
       <p>Match the accessory to your console before you buy. The two storage systems are different.</p>
       {affiliate ? <p className="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p> : null}
+      <section className="gear-feature">
+        <Image src="/images/pulse-elite-vice-city.png" alt="PULSE Elite style headset beside a neon-lit Vice City window" fill sizes="(min-width: 1100px) 1100px, 100vw" className="gear-feature__image gear-feature__image--desktop" />
+        <Image src="/images/pulse-elite-vice-city-mobile.png" alt="" fill sizes="(max-width: 700px) 100vw, 1px" className="gear-feature__image gear-feature__image--mobile" />
+        <div className="gear-feature__copy">
+          <h2>Hear the city</h2>
+          <p>PULSE Elite for PS5. Check the model and seller before ordering.</p>
+          <a href={amazonSearch("PlayStation PULSE Elite wireless headset PS5")} rel="sponsored nofollow noopener noreferrer">Find PULSE Elite on Amazon</a>
+        </div>
+      </section>
       <div className="gear-list">
         <section>
           <h2>PS5 storage</h2>
